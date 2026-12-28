@@ -8,7 +8,7 @@ Implement reusable angle utilities and 2D rotation operations, then inspect the 
 
 ### Angle operations
 
-The local `angle_operations.py` implementation covers:
+The `angle_operations.py` implementation covers:
 
 - Degree-to-radian conversion with NumPy.
 - Radian-to-degree conversion with NumPy.
@@ -18,7 +18,7 @@ The local `angle_operations.py` implementation covers:
 
 ### Rotation matrices
 
-The local `rotation_matrices.py` implementation covers:
+The `rotation_matrices.py` implementation covers:
 
 - Construction of the standard 2D counterclockwise rotation matrix:
 
@@ -30,7 +30,7 @@ The local `rotation_matrices.py` implementation covers:
 
 ### Visualization
 
-The local `rotation_visualization.py` script uses Matplotlib to display the original and rotated square on a Cartesian plane. The plot includes coordinate axes, a legend, and labels for the original and rotated vertices with their coordinates.
+The `rotation_visualization.py` script uses Matplotlib to display the original and rotated square on a Cartesian plane. The plot includes coordinate axes, a legend, and labels for the original and rotated vertices with their coordinates.
 
 ## Verification performed
 
@@ -51,7 +51,7 @@ A 2D rotation changes a vector's direction while preserving its magnitude. A pos
 
 ## Evidence and publication status
 
-The Matplotlib GUI plot was displayed and inspected in the local development environment. A screenshot is retained by the learner. The source files and screenshot have not yet been uploaded to this GitHub repository; the README therefore identifies this work as locally implemented with Git synchronization pending.
+The source files are published in `03_angles_rotations/`. Result screenshots are published in `03_angles_rotations/results/`, including `angle_operations_calc.png`, `rotation_matrices_calc.png`, `rotation_visuals.png`, `visual_1.png` and `visual_2.png`. The labelled 90° rotation GUI plot was displayed and inspected during implementation.
 
 ## Next topic
 
