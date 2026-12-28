@@ -2,7 +2,7 @@
 
 ### Week 02 | Robotics Fundamentals & Differential-Drive Simulator
 
-A hands-on robotics engineering project exploring the mathematical and computational foundations of mobile robot motion, progressing toward the development of a differential-drive robot simulator.
+A hands-on robotics engineering project exploring the mathematical and computational foundations of mobile robot motion, progressing toward a differential-drive robot simulator.
 
 ---
 
@@ -24,21 +24,46 @@ This repository is part of an eight-week engineering project focused on developi
 
 ---
 
-## 03. Learning & Implementation
+## 03. Learning & Implementation Progress
 
-| No. | Topic | Progress |
-|---|---|---|
-| 01 | Vectors | Theory & implementation |
-| 02 | Matrices | Theory & implementation |
-| 03 | Angles & Rotations | Theory completed |
-| 04 | Coordinate Frames | Upcoming |
-| 05 | Transformations | Upcoming |
-| 06 | Differential-Drive Kinematics | Upcoming |
-| 07 | Wheel & Robot Velocity | Upcoming |
-| 08 | Robot Pose | Upcoming |
-| 09 | Odometry | Upcoming |
-| 10 | PID Control | Upcoming |
-| 11 | Integration Task | Upcoming |
+| No. | Topic | Theory | Implementation / Evidence | Status |
+|---|---|---|---|---|
+| 01 | Vectors | Completed | Python operations and visualization | Completed |
+| 02 | Matrices | Completed | Python operations and visualization | Completed |
+| 03 | Angles & Rotations | Completed | Python angle utilities, rotation matrices, vector/point rotation and labelled GUI visualization; completed and tested locally | Implemented locally — Git sync pending |
+| 04 | Coordinate Frames | Upcoming | — | Not started |
+| 05 | Transformations | Upcoming | — | Not started |
+| 06 | Differential-Drive Kinematics | Upcoming | — | Not started |
+| 07 | Wheel & Robot Velocity | Upcoming | — | Not started |
+| 08 | Robot Pose | Upcoming | — | Not started |
+| 09 | Odometry | Upcoming | — | Not started |
+| 10 | PID Control | Upcoming | — | Not started |
+| 11 | Integration Task | Upcoming | — | Not started |
+
+### Angles & Rotations — Local Implementation Summary
+
+The Angles & Rotations topic has been implemented and executed successfully in the local Week 2 workspace.
+
+**`angle_operations.py`**
+- Degree-to-radian and radian-to-degree conversion.
+- Sine, cosine and tangent calculations.
+- `atan2(y, x)` heading calculation from a 2D direction vector.
+- Angle normalization to the interval [-π, π).
+
+**`rotation_matrices.py`**
+- Construction of a 2D counterclockwise rotation matrix.
+- Rotation of a single 2D vector.
+- Rotation of multiple 2D points around the origin.
+- Validation that a vector has exactly two elements and that point arrays have shape (N, 2).
+
+**`rotation_visualization.py`**
+- Matplotlib visualization of original and rotated shapes.
+- Coordinate axes, legend and point labels with their coordinates.
+- GUI visualization verified locally using a 90° counterclockwise rotation.
+
+**Checks performed:** 90° converts to π/2 radians; `atan2(1, 1)` returns 45°; normalization maps 270° to −90°, −270° to 90°, and 900° to −180°; rotating [1, 0] by 0°, 45°, 90°, 180° and 270° preserves its unit magnitude; a four-point square rotates correctly by 90°.
+
+> The Angles & Rotations implementation and its GUI plot are verified in the local workspace. The corresponding source files and visual evidence still need to be committed and pushed before they can be browsed in this repository.
 
 ---
 
@@ -47,7 +72,7 @@ This repository is part of an eight-week engineering project focused on developi
 | Technology | Application |
 |---|---|
 | Python | Core implementation |
-| NumPy | Numerical computing |
+| NumPy | Numerical computing and matrix operations |
 | Matplotlib | Mathematical visualization |
 | Git & GitHub | Version control |
 | Ubuntu / WSL | Development environment |
@@ -69,15 +94,18 @@ Week_2/
 │   ├── matrix_visualization.py
 │   └── results/
 │
-├── 03_angles_rotations/
+├── 03_angles_rotations/       # implemented locally; Git sync pending
+│   ├── angle_operations.py
+│   ├── rotation_matrices.py
+│   ├── rotation_visualization.py
 │   └── results/
 │
 ├── docs/
 │   ├── roadmap/
 │   │   ├── project-1-overview-roadmap.png
 │   │   └── week-2-robotics-fundamentals-roadmap.png
-│   │
 │   └── reports/
+│       └── angles-and-rotations.md
 │
 ├── requirements.txt
 ├── .gitignore
@@ -88,9 +116,7 @@ Week_2/
 
 ## 06. Results & Visual Evidence
 
-Each topic includes dedicated implementation files and a `results/` directory for generated plots, mathematical visualizations and experimental evidence.
-
-Results will be documented alongside their corresponding implementations.
+Each topic has a dedicated implementation area and a `results/` directory for generated plots, mathematical visualizations and experimental evidence. The Angles & Rotations GUI plot has been viewed and checked locally; its screenshot is retained in the working session and has not yet been uploaded to this repository.
 
 ---
 
@@ -105,6 +131,8 @@ git clone https://github.com/Loveleen-Bains/Project-1-Week-2-Robotics-Fundamenta
 
 cd Project-1-Week-2-Robotics-Fundamentals
 
+python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
