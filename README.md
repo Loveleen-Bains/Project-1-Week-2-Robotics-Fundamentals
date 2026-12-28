@@ -30,7 +30,7 @@ This repository is part of an eight-week engineering project focused on developi
 |---|---|---|---|---|
 | 01 | Vectors | Completed | Python operations and visualization | Completed |
 | 02 | Matrices | Completed | Python operations and visualization | Completed |
-| 03 | Angles & Rotations | Completed | Python angle utilities, rotation matrices, vector/point rotation and labelled GUI visualization; completed and tested locally | Implemented locally — Git sync pending |
+| 03 | Angles & Rotations | Completed | Angle utilities, 2D rotation matrices, vector/point rotation and labelled GUI visualization | Published: source + results |
 | 04 | Coordinate Frames | Upcoming | — | Not started |
 | 05 | Transformations | Upcoming | — | Not started |
 | 06 | Differential-Drive Kinematics | Upcoming | — | Not started |
@@ -40,9 +40,9 @@ This repository is part of an eight-week engineering project focused on developi
 | 10 | PID Control | Upcoming | — | Not started |
 | 11 | Integration Task | Upcoming | — | Not started |
 
-### Angles & Rotations — Local Implementation Summary
+### Angles & Rotations — Implementation Summary
 
-The Angles & Rotations topic has been implemented and executed successfully in the local Week 2 workspace.
+The Angles & Rotations topic has been implemented, tested and published in this Week 2 repository.
 
 **`angle_operations.py`**
 - Degree-to-radian and radian-to-degree conversion.
@@ -59,11 +59,11 @@ The Angles & Rotations topic has been implemented and executed successfully in t
 **`rotation_visualization.py`**
 - Matplotlib visualization of original and rotated shapes.
 - Coordinate axes, legend and point labels with their coordinates.
-- GUI visualization verified locally using a 90° counterclockwise rotation.
+- Matplotlib GUI visualization verified with a 90° counterclockwise rotation and labelled vertex coordinates.
 
 **Checks performed:** 90° converts to π/2 radians; `atan2(1, 1)` returns 45°; normalization maps 270° to −90°, −270° to 90°, and 900° to −180°; rotating [1, 0] by 0°, 45°, 90°, 180° and 270° preserves its unit magnitude; a four-point square rotates correctly by 90°.
 
-> The Angles & Rotations implementation and its GUI plot are verified in the local workspace. The corresponding source files and visual evidence still need to be committed and pushed before they can be browsed in this repository.
+> The Angles & Rotations source files and result screenshots are published in this repository. The GUI plot shows the original and 90° counterclockwise-rotated square with labelled coordinates.
 
 ---
 
@@ -87,18 +87,18 @@ Week_2/
 ├── 01_vectors/
 │   ├── vector_operations.py
 │   ├── vector_visualization.py
-│   └── results/
+│   └── results/  # calculation and visualization screenshots
 │
 ├── 02_matrices/
 │   ├── matrix_operations.py
 │   ├── matrix_visualization.py
-│   └── results/
+│   └── results/  # calculation and visualization screenshots
 │
-├── 03_angles_rotations/       # implemented locally; Git sync pending
+├── 03_angles_rotations/
 │   ├── angle_operations.py
 │   ├── rotation_matrices.py
 │   ├── rotation_visualization.py
-│   └── results/
+│   └── results/  # calculation and rotation visualization screenshots
 │
 ├── docs/
 │   ├── roadmap/
@@ -116,7 +116,7 @@ Week_2/
 
 ## 06. Results & Visual Evidence
 
-Each topic has a dedicated implementation area and a `results/` directory for generated plots, mathematical visualizations and experimental evidence. The Angles & Rotations GUI plot has been viewed and checked locally; its screenshot is retained in the working session and has not yet been uploaded to this repository.
+Each topic has a dedicated implementation area and a `results/` directory for generated plots and experimental evidence. Published evidence includes `01_vectors/results/` (calculation and visualization screenshots), `02_matrices/results/` (calculation and visualization screenshots), and `03_angles_rotations/results/` (angle calculations, rotation-matrix calculations, and labelled rotation visualizations).
 
 ---
 
